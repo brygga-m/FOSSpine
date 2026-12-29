@@ -1,0 +1,7 @@
+total count = 6
+part size = 209715200
+part size = 209715200
+part size = 209715200
+part size = 209715200
+part size = 209715200
+part size = 50585600
