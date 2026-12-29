@@ -1,0 +1,1 @@
+ globalDA.mach_mode=0 console=null debugSerial=off model=us bootver=BL_A.23.D0.06.00.00.00 secureboot root=/dev/mmcblk0p3 androidboot.hardware=tcc803x androidboot.mode=emmc androidboot.serialno=00002302171909530009 androidboot.memtype=0 androidboot.wifimac= androidboot.btaddr=FC4DD4F7E61D vmalloc=480M quiet

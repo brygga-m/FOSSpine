@@ -1,0 +1,37 @@
+Module                  Size  Used by
+usb_f_fs               36864  0
+u_audio                20480  0
+u_ether                20480  0
+libcomposite           57344  2 usb_f_fs,u_audio
+hevc_dev               16384  0
+jpu_dev                16384  0
+usb_storage            53248  1
+texfat                258048  0
+ohci_tcc               16384  0
+ehci_tcc               20480  1 ohci_tcc
+xhci_plat_hcd          16384  0
+xhci_hcd              139264  1 xhci_plat_hcd
+dwc3_tcc               16384  0
+dwc3                   61440  0
+dwc2                  172032  0
+ohci_platform          16384  0
+ohci_hcd               45056  2 ohci_tcc,ohci_platform
+ehci_platform          16384  0
+ehci_hcd               69632  2 ehci_tcc,ehci_platform
+tcc_snd_card           20480  0
+tcc_audio_chmux        16384  0
+tcc_cdif               16384  0
+tcc_spdif              16384  0
+tcc_i2s                24576  6
+tcc_adma_pcm           24576  6
+snd_soc_ak4601         65536  0
+sdhci_tcc_mod          32768  0
+sd_mod                 40960  2
+scsi_mod              122880  2 sd_mod,usb_storage
+mousedev               20480  0
+sd8887                417792  1
+mlan                  356352  1 sd8887
+vpu                    98304  2 hevc_dev,jpu_dev
+jpu_c6_lib_arm_v4_14   147456  1 vpu
+hevc_lib_arm_v4_14    393216  1 vpu
+vpu_c7_lib_arm_v4_14  1007616  1 vpu

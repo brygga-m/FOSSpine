@@ -1,0 +1,1 @@
+Linux neusoft-tcc8034 4.14.137-tcc #1 SMP PREEMPT Thu Nov 9 06:48:03 UTC 2023 armv7l GNU/Linux

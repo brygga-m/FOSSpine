@@ -1,0 +1,39 @@
+ALPINE ILX507 - eMMC DUMP MANIFEST
+Captured: 2026-12-20 16:32-16:45 local time
+Source: Alpine ILX507 head unit @ 192.168.137.84, root telnetd via CarByCar USB exploit (NCC Pwn2Own)
+Method: dd if=/dev/mmcblk0 bs=1M conv=noerror,sync | /usr/bin/nc -> recv_dump.py over WiFi (laptop ICS hotspot 192.168.137.1)
+
+ilx507_emmc_full.bin
+  size:   7,818,182,656 bytes (7456 MiB) = full /dev/mmcblk0 (7,634,944 x 1KiB blocks)
+  sha256: 0ca344651600fba9d3b71c632532ae43013b221c4bdc9de956bc6d8c714b64f7
+  dd:     7456+0 records in/out - ZERO read errors, 781 s @ ~10 MB/s
+
+Partition table (GPT; starts in 512B sectors, verified == live unit sysfs):
+  p1  start=34         32768 KiB
+  p2  start=65570      10240 KiB
+  p3  start=86050      1572864 KiB   rootfs (ext4)
+  p4  start=3231778    10240 KiB
+  p5  start=3252258    1572864 KiB   ext4
+  p6  start=6397986    8192 KiB
+  p7  start=6414370    24576 KiB
+  p8  start=6463522    8192 KiB
+  p9  start=6479906    24576 KiB
+  p10 start=6529058    1331200 KiB   /var/local (ext4)
+  p11 start=9191458    20480 KiB
+  p12 start=9232418    66560 KiB
+  p13 start=9365538    1048576 KiB   /opt/data (ext4)
+  p14 start=11462690   1572864 KiB   /opt/ota (ext4)
+  p15 start=14608418   330718 KiB
+  ext4 magic (0xEF53) verified at p3/p5/p10/p13/p14 superblocks.
+
+extras.tar.gz -> extracted to extras/
+  boot0.img, boot1.img   8 MiB each - boot partitions
+  rpmb.img               EMPTY - RPMB locked (read I/O error; auth-protected)
+  etc.tar.gz, varlocal.tar.gz - config snapshots
+  ps.txt netstat.txt dmesg.txt cmdline.txt - live-state snapshot
+  dd_main.log            - dd stats proving zero-error capture
+
+Note on hashes: live-device sha256 of /dev/mmcblk0 taken AFTER the dump differs
+(0253280b... ~17:05, b2e25ec5... ~17:17) because the running unit keeps writing
+to eMMC. The dump is a point-in-time snapshot; integrity is established by
+exact size + zero-error dd + GPT table match vs live sysfs + ext4 magics.

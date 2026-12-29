@@ -1,0 +1,1 @@
+Linux version 4.14.137-tcc (oe-user@oe-host) (gcc version 7.2.1 20171011 (Linaro GCC 7.2-2017.11)) #1 SMP PREEMPT Thu Nov 9 06:48:03 UTC 2023

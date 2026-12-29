@@ -1,0 +1,147 @@
+Active Internet connections (servers and established)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State       
+tcp        0      0 0.0.0.0:39027           0.0.0.0:*               LISTEN      
+tcp        0      0 0.0.0.0:30515           0.0.0.0:*               LISTEN      
+tcp        0      0 0.0.0.0:23              0.0.0.0:*               LISTEN      
+tcp        0      0 127.0.0.1:2009          0.0.0.0:*               LISTEN      
+tcp        0      0 0.0.0.0:2086            0.0.0.0:*               LISTEN      
+tcp        0      0 0.0.0.0:32839           0.0.0.0:*               LISTEN      
+tcp        0      0 0.0.0.0:40553           0.0.0.0:*               LISTEN      
+tcp        0      0 0.0.0.0:5355            0.0.0.0:*               LISTEN      
+tcp        0      0 127.0.0.1:39588         127.0.0.1:2086          ESTABLISHED 
+tcp        0      0 127.0.0.1:2086          127.0.0.1:39586         ESTABLISHED 
+tcp        0      0 127.0.0.1:2086          127.0.0.1:39588         ESTABLISHED 
+tcp        0      0 127.0.0.1:39586         127.0.0.1:2086          ESTABLISHED 
+tcp        0      0 :::3490                 :::*                    LISTEN      
+tcp        0      0 :::5355                 :::*                    LISTEN      
+tcp        0      0 ::1:3490                ::1:35450               ESTABLISHED 
+tcp        0      0 ::1:35450               ::1:3490                ESTABLISHED 
+udp        0      0 0.0.0.0:57725           0.0.0.0:*                           
+udp        0      0 0.0.0.0:5353            0.0.0.0:*                           
+udp        0      0 0.0.0.0:5355            0.0.0.0:*                           
+udp        0      0 127.0.0.53:53           0.0.0.0:*                           
+udp        0      0 0.0.0.0:68              0.0.0.0:*                           
+udp        0      0 0.0.0.0:68              0.0.0.0:*                           
+udp        0      0 :::5353                 :::*                                
+udp        0      0 :::5355                 :::*                                
+udp        0      0 :::38911                :::*                                
+Active UNIX domain sockets (servers and established)
+Proto RefCnt Flags       Type       State         I-Node Path
+unix  2      [ ACC ]     STREAM     LISTENING       3851 /run/tdd/c2s
+unix  2      [ ACC ]     STREAM     LISTENING       3854 /run/tdd/s2c_a
+unix  6      [ ]         DGRAM                     10006 /var/run/wpa_supplicant/mlan0
+unix  2      [ ]         DGRAM                     11817 /tmp/wpa_ctrl_350-1
+unix  2      [ ]         DGRAM                     11819 /tmp/wpa_ctrl_350-2
+unix  2      [ ACC ]     STREAM     LISTENING       7215 /var/run/mdnsd
+unix  2      [ ACC ]     STREAM     LISTENING       7728 /tmp/sxmsocket
+unix  2      [ ]         DGRAM                      4154 /run/systemd/notify
+unix  2      [ ACC ]     STREAM     LISTENING       4158 /run/systemd/private
+unix  2      [ ACC ]     STREAM     LISTENING       8965 @mediahub2
+unix  2      [ ACC ]     SEQPACKET  LISTENING       4171 /run/udev/control
+unix  2      [ ]         DGRAM                      4176 /run/systemd/journal/syslog
+unix  2      [ ]         DGRAM                     11397 /tmp/wpa_ctrl_804-1
+unix  2      [ ]         DGRAM                     11399 /tmp/wpa_ctrl_804-2
+unix  2      [ ACC ]     STREAM     LISTENING       5284 /tmp/dlt-ctrl.sock
+unix  2      [ ACC ]     STREAM     LISTENING       9131 /run/tdd/s2c/803
+unix  2      [ ACC ]     STREAM     LISTENING       6577 /run/user/root/wayland-0
+unix  2      [ ACC ]     STREAM     LISTENING       7143 /run/pulse/native
+unix  2      [ ACC ]     STREAM     LISTENING       7146 /run/pulse/cli
+unix  2      [ ACC ]     STREAM     LISTENING       3563 /var/run/dbus/system_bus_socket
+unix  3      [ ]         SEQPACKET  CONNECTED       8255 @00001
+unix  3      [ ]         STREAM     CONNECTED       8653 
+unix  3      [ ]         STREAM     CONNECTED      10092 
+unix  3      [ ]         STREAM     CONNECTED       7731 
+unix  3      [ ]         STREAM     CONNECTED       9833 @mediahub2
+unix  3      [ ]         STREAM     CONNECTED       9394 
+unix  3      [ ]         DGRAM                      4598 
+unix  3      [ ]         STREAM     CONNECTED      10108 
+unix  3      [ ]         STREAM     CONNECTED       8685 
+unix  3      [ ]         DGRAM                      3558 
+unix  3      [ ]         SEQPACKET  CONNECTED       8252 
+unix  3      [ ]         STREAM     CONNECTED      10115 
+unix  3      [ ]         STREAM     CONNECTED       8339 
+unix  3      [ ]         STREAM     CONNECTED       8283 
+unix  3      [ ]         STREAM     CONNECTED       9845 @mediahub2
+unix  3      [ ]         STREAM     CONNECTED       6999 
+unix  3      [ ]         STREAM     CONNECTED       9127 /run/tdd/s2c_a
+unix  3      [ ]         STREAM     CONNECTED       6821 
+unix  3      [ ]         STREAM     CONNECTED       8431 
+unix  3      [ ]         STREAM     CONNECTED       6583 
+unix  3      [ ]         STREAM     CONNECTED       8592 
+unix  3      [ ]         STREAM     CONNECTED       6899 
+unix  3      [ ]         STREAM     CONNECTED       8338 
+unix  3      [ ]         DGRAM                      4157 
+unix  3      [ ]         STREAM     CONNECTED       8654 
+unix  3      [ ]         STREAM     CONNECTED      10093 
+unix  3      [ ]         STREAM     CONNECTED       9392 /var/run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED       3711 /var/run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED       9083 @mediahub2
+unix  3      [ ]         DGRAM                      3557 
+unix  3      [ ]         DGRAM                      4597 
+unix  3      [ ]         STREAM     CONNECTED       9393 /run/pulse/native
+unix  3      [ ]         STREAM     CONNECTED      10110 
+unix  3      [ ]         STREAM     CONNECTED       8323 
+unix  3      [ ]         STREAM     CONNECTED       9396 
+unix  3      [ ]         STREAM     CONNECTED       6998 
+unix  3      [ ]         STREAM     CONNECTED       8286 
+unix  3      [ ]         STREAM     CONNECTED       8393 
+unix  3      [ ]         STREAM     CONNECTED       9121 
+unix  3      [ ]         STREAM     CONNECTED       9843 
+unix  3      [ ]         STREAM     CONNECTED       9844 @mediahub2
+unix  3      [ ]         STREAM     CONNECTED       8432 
+unix  3      [ ]         STREAM     CONNECTED       3709 
+unix  3      [ ]         STREAM     CONNECTED       9397 /run/user/root/wayland-0
+unix  3      [ ]         STREAM     CONNECTED       6820 
+unix  3      [ ]         STREAM     CONNECTED       6900 /run/user/root/wayland-0
+unix  3      [ ]         STREAM     CONNECTED       6589 
+unix  3      [ ]         STREAM     CONNECTED       8593 
+unix  3      [ ]         STREAM     CONNECTED       8594 
+unix  3      [ ]         STREAM     CONNECTED       3581 
+unix  3      [ ]         DGRAM                      4156 
+unix  3      [ ]         STREAM     CONNECTED       8795 /var/run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED       9391 
+unix  3      [ ]         STREAM     CONNECTED       8658 
+unix  3      [ ]         STREAM     CONNECTED       3710 
+unix  3      [ ]         SEQPACKET  CONNECTED       8256 
+unix  3      [ ]         STREAM     CONNECTED       8787 
+unix  3      [ ]         STREAM     CONNECTED       7056 
+unix  3      [ ]         STREAM     CONNECTED      10111 
+unix  3      [ ]         STREAM     CONNECTED       6752 
+unix  3      [ ]         STREAM     CONNECTED       9082 
+unix  3      [ ]         DGRAM                      3560 
+unix  3      [ ]         STREAM     CONNECTED       9122 /run/tdd/c2s
+unix  3      [ ]         STREAM     CONNECTED       6825 /var/run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED       8287 
+unix  3      [ ]         STREAM     CONNECTED       3858 /var/run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED       6955 /run/user/root/wayland-0
+unix  3      [ ]         STREAM     CONNECTED       6345 /var/run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED       6584 
+unix  3      [ ]         STREAM     CONNECTED       8447 
+unix  3      [ ]         STREAM     CONNECTED       9136 
+unix  3      [ ]         STREAM     CONNECTED       6897 
+unix  3      [ ]         STREAM     CONNECTED       8302 
+unix  3      [ ]         STREAM     CONNECTED       3848 /var/run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED       9395 /var/run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED       8595 
+unix  3      [ ]         STREAM     CONNECTED       8322 
+unix  3      [ ]         STREAM     CONNECTED       7730 
+unix  3      [ ]         STREAM     CONNECTED      10107 
+unix  3      [ ]         STREAM     CONNECTED       8659 
+unix  3      [ ]         DGRAM                      3559 
+unix  3      [ ]         STREAM     CONNECTED       9117 
+unix  3      [ ]         STREAM     CONNECTED       7057 
+unix  3      [ ]         STREAM     CONNECTED      10114 
+unix  3      [ ]         STREAM     CONNECTED       6753 /run/user/root/wayland-0
+unix  3      [ ]         SEQPACKET  CONNECTED       8251 
+unix  3      [ ]         STREAM     CONNECTED       6344 
+unix  3      [ ]         STREAM     CONNECTED       3857 
+unix  3      [ ]         STREAM     CONNECTED       6954 
+unix  3      [ ]         STREAM     CONNECTED       9126 
+unix  3      [ ]         STREAM     CONNECTED       8282 
+unix  3      [ ]         STREAM     CONNECTED       9138 /run/tdd/s2c/803
+unix  3      [ ]         STREAM     CONNECTED       6724 /run/user/root/wayland-0
+unix  3      [ ]         STREAM     CONNECTED       8448 
+unix  3      [ ]         STREAM     CONNECTED       8303 
+unix  3      [ ]         STREAM     CONNECTED       9832 
+unix  3      [ ]         STREAM     CONNECTED       3847 
+unix  3      [ ]         STREAM     CONNECTED       6898 /run/user/root/wayland-0

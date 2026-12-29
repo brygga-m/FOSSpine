@@ -1,0 +1,21 @@
+total 72
+drwxr-xr-x  20 root root  4096 Nov  9  2023 .
+drwxr-xr-x  20 root root  4096 Nov  9  2023 ..
+drwxr-xr-x   2 root root  4096 Nov  8  2023 Data
+drwxr-xr-x   2 root root  4096 Nov  9  2023 bin
+drwxr-xr-x   2 root root  4096 Nov  8  2023 boot
+drwxr-xr-x  12 root root  3920 Dec 20 17:55 dev
+drwxr-xr-x  33 root root  4096 Dec 20 16:45 etc
+drwxr-xr-x   4 root root  4096 Nov  9  2023 home
+drwxr-xr-x   9 root root  4096 Nov  9  2023 lib
+drwx------   2 root root 16384 Nov  9  2023 lost+found
+drwxr-xr-x   2 root root  4096 Nov  8  2023 media
+drwxr-xr-x   2 root root  4096 Nov  8  2023 mnt
+drwxr-xr-x   6 root root  4096 Nov  9  2023 opt
+dr-xr-xr-x 183 root root     0 Dec 31  1969 proc
+drwxr-xr-x  17 root root   560 Dec 20 16:45 run
+drwxr-xr-x   2 root root  4096 Nov  9  2023 sbin
+dr-xr-xr-x  12 root root     0 Dec 20 16:41 sys
+drwxrwxrwt  13 root root   720 Dec 20 18:45 tmp
+drwxr-xr-x  10 root root  4096 Nov  9  2023 usr
+drwxr-xr-x   8 root root  4096 Nov  8  2023 var
