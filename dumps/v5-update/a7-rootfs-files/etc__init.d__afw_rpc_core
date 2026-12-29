@@ -1,0 +1,66 @@
+#! /bin/sh
+# Description: rpc core for cpu communication using mailbox
+
+# Source function library.
+#. /etc/init.d/functions
+
+DAEMON=/usr/bin/afw_rpc_core
+RUNDIR=/var/run/afw_rpc_core
+DESC="afw_rpc_core_A7"
+ARGUMENTS=""
+
+test -x $DAEMON || exit 0
+
+[ -z "$SYSCONFDIR" ] && SYSCONFDIR=/var/lib/afw_rpc_core
+mkdir -p $SYSCONFDIR
+
+check_for_no_start() {
+    # forget it if we're trying to start, and /var/lib/afw_rpc_core/afw_rpc_core_not_to_be_run exists
+    if [ -e $SYSCONFDIR/afw_rpc_core_not_to_be_run ]; then
+	echo "afw_rpc_core not in use ($SYSCONFDIR/afw_rpc_core_not_to_be_run)"
+	exit 0
+    fi
+}
+
+check_privsep_dir() {
+    # Create the PrivSep empty dir if necessary
+    if [ ! -d /var/run/afw_rpc_core ]; then
+		mkdir -p $RUNDIR
+    fi
+}
+
+case "$1" in
+  start)
+	check_for_no_start
+  	echo -n "Starting $DESC: "
+	check_privsep_dir
+	$DAEMON $ARGUMENTS &
+  	echo "done."
+	;;
+  stop)
+  	echo -n "Stopping $DESC: "
+	killall $DAEMON
+  	echo "done."
+	;;
+
+  restart)
+  	echo -n "Restarting $DESC: "
+	killall $DAEMON
+	check_for_no_start
+	check_privsep_dir
+	sleep 1
+	$DAEMON $ARGUMENTS &
+	echo "."
+	;;
+
+  status)
+	status $DAEMON
+	exit $?
+  ;;
+
+  *)
+	echo "Usage: /etc/init.d/afw_rpc_core {start|stop|status|restart}"
+	exit 1
+esac
+
+exit 0
